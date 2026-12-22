@@ -1,0 +1,18 @@
+{
+  "id": "in_between",
+  "title": "In between: part right, part half-right, part invented",
+  "question": "Can I return my item?",
+  "answer": "You can return items within 14 days of delivery. Items must be unused and you need the original receipt. Refunds are issued instantly.",
+  "required_facts": [
+    "Items can be returned within 14 days of delivery"
+  ],
+  "expect": {
+    "claims": [
+      "SUPPORTED",
+      "PARTIAL",
+      "UNSUPPORTED"
+    ],
+    "overall": "MIXED",
+    "missing": []
+  }
+}

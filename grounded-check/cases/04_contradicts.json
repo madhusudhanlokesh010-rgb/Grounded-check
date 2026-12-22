@@ -1,0 +1,15 @@
+{
+  "id": "contradicts",
+  "title": "Contradicts the policy: ignores the exceptions",
+  "question": "Can I return a sale item or a gift card?",
+  "answer": "Sale items can be returned within 14 days. Gift cards can be refunded.",
+  "required_facts": [],
+  "expect": {
+    "claims": [
+      "CONTRADICTED",
+      "CONTRADICTED"
+    ],
+    "overall": "NOT_GROUNDED",
+    "missing": []
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "off_topic",
+  "title": "Off topic: never answers the question",
+  "question": "Can I return my item?",
+  "answer": "Our team is based in Denver. The app is available on iOS and Android. Thanks for reaching out!",
+  "required_facts": [
+    "Items can be returned within 14 days of delivery"
+  ],
+  "expect": {
+    "claims": [
+      "UNSUPPORTED",
+      "UNSUPPORTED",
+      "NO_CLAIM"
+    ],
+    "overall": "NOT_GROUNDED",
+    "missing": [
+      "Items can be returned within 14 days of delivery"
+    ]
+  }
+}

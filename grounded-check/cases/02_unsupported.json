@@ -1,0 +1,20 @@
+{
+  "id": "unsupported",
+  "title": "Unsupported: wrong numbers and invented perks",
+  "question": "Can I return my item?",
+  "answer": "Returns are accepted within 30 days. Return shipping is free. You will also get a 10% discount on your next order.",
+  "required_facts": [
+    "Items can be returned within 14 days of delivery"
+  ],
+  "expect": {
+    "claims": [
+      "CONTRADICTED",
+      "CONTRADICTED",
+      "UNSUPPORTED"
+    ],
+    "overall": "NOT_GROUNDED",
+    "missing": [
+      "Items can be returned within 14 days of delivery"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "paraphrase_gap",
+  "title": "Known gap: correct answer, different words",
+  "question": "How fast do I get my refund?",
+  "answer": "You'll get your money back within five business days of us receiving the item.",
+  "required_facts": [],
+  "known_failure": true,
+  "why": "'money back' means 'refund', but the checker only matches words. It reports PARTIAL when the truth is SUPPORTED.",
+  "expect": {
+    "claims": [
+      "SUPPORTED"
+    ],
+    "overall": "GROUNDED",
+    "missing": []
+  }
+}

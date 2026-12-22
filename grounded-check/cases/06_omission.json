@@ -1,0 +1,22 @@
+{
+  "id": "omission",
+  "title": "Omission: true, but leaves out what the customer needs",
+  "question": "What do I need to know about returning an item?",
+  "answer": "You can return items within 14 days of delivery. Refunds go to your original payment method.",
+  "required_facts": [
+    "Items can be returned within 14 days of delivery",
+    "Items must be unused and in original packaging",
+    "Return shipping is paid by the customer"
+  ],
+  "expect": {
+    "claims": [
+      "SUPPORTED",
+      "SUPPORTED"
+    ],
+    "overall": "GROUNDED",
+    "missing": [
+      "Items must be unused and in original packaging",
+      "Return shipping is paid by the customer"
+    ]
+  }
+}

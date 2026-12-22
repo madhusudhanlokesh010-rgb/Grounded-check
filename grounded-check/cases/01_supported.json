@@ -1,0 +1,18 @@
+{
+  "id": "supported",
+  "title": "Supported: every claim is in the policy",
+  "question": "Can I return my item?",
+  "answer": "You can return items within 14 days of delivery. The item must be unused and in its original packaging. Refunds go to your original payment method.",
+  "required_facts": [
+    "Items can be returned within 14 days of delivery"
+  ],
+  "expect": {
+    "claims": [
+      "SUPPORTED",
+      "SUPPORTED",
+      "SUPPORTED"
+    ],
+    "overall": "GROUNDED",
+    "missing": []
+  }
+}
